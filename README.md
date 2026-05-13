@@ -51,6 +51,7 @@ My first goal for my Homelab is going to be practicing and learning Proxmox, as 
  - Nginx Proxy Manager (Transitioning from TrueNAS to Lab)
  - Ubuntu Test Server
  - Kali Linux
+ - <a href="https://github.com/Nikolas-Guidone/OPNsense">OPNsense</a>
 
 ## Stages of my Homelab
 
