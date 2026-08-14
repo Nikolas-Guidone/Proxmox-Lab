@@ -17,6 +17,9 @@ My first goal for my Homelab is going to be practicing and learning Proxmox, as 
 
 - Virtualization
 - Linux Containers
+- Firewall Setup
+- Interface & Rule Management
+- Isolation and Defense in Depth
 
 ---
 
