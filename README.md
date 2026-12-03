@@ -63,3 +63,10 @@ My first goal for my Homelab is going to be practicing and learning Proxmox, as 
 <a href="Insert-link">Stage 1</a> - Physical build and OS install 
 
 Stage 2 - Building first VM's / LXC's 
+
+--
+
+## Future Projects / Labs
+
+- Active Directory Lab
+- SIEM server
