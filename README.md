@@ -64,7 +64,6 @@ My first goal for my Homelab is going to be practicing and learning Proxmox, as 
 
 Stage 2 - Building first VM's / LXC's 
 
---
 
 ## Future Projects / Labs
 
