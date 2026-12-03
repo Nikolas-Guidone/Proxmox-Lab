@@ -50,12 +50,15 @@ My first goal for my Homelab is going to be practicing and learning Proxmox, as 
 
 ## Current VM's and Services Running
 
- - PiHole (Transitioning from TrueNAS to Lab)
- - Nginx Proxy Manager (Transitioning from TrueNAS to Lab)
- - Ubuntu Test Server
- - Kali Linux
+ - PiHole
+ - Caddy Proxy Manager
+ - Home Assistant
+ - Attack Boxes and Exploitable Targets
+ - Isolated Sandboxes
+ - Jellyfin
  - <a href="https://github.com/Nikolas-Guidone/OPNsense">OPNsense</a>
 
 ## Stages of my Homelab
 
 | <a href="Insert-link">Stage 1</a> - Physical build and OS install |
+| Stage 2 - Building first VM's / LXC's
